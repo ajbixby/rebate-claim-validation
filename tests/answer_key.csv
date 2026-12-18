@@ -1,0 +1,175 @@
+parent,city,state,claim_name,scenario
+Northwind Foodservice,Norfolk,VA,NORTHWIND FOODSERVICE - Norfolk,redist_full
+Northwind Foodservice,Erie,PA,Northwind Foodservice ERIE PA,redist_full
+Northwind Foodservice,Memphis,TN,Northwind Foodservice #35,redist_full
+Northwind Foodservice,Macon,GA,Northwind Food Service MACON GA,redist_full
+Keystone Provisions,Memphis,TN,Keystone Provisions #21,short_sister
+Keystone Provisions,Toledo,OH,KSP FOOD DIST #14,redist_full
+Keystone Provisions,Wilmington,NC,Keystone Provisions Inc. (Wilmington),redist_full
+Blue Ridge Food Co,Raleigh,NC,BLUE RIDGE FOOD CO #22,redist_full
+Blue Ridge Food Co,Baltimore,MD,BLUE RIDGE FOOD CO (Baltimore),redist_full
+Blue Ridge Food Co,Reading,PA,Blue Ridge - Reading,short_sister
+Blue Ridge Food Co,Atlanta,GA,Blue Ridge Food Co ATLANTA GA,erp_topup
+Blue Ridge Food Co,Louisville,KY,Blue Ridge LOUISVILLE KY,erp_topup
+Harborline Distributors,Altoona,PA,Harborline Dist. ALTOONA PA,redist_full
+Harborline Distributors,Atlanta,GA,HARBORLINE DISTRIBUTORS ATLANTA GA,redist_full
+Harborline Distributors,Lancaster,PA,Harborline Dist. #43,redist_full
+Harborline Distributors,Indianapolis,IN,HARBORLINE DISTRIBUTORS #27,redist_full
+Harborline Distributors,Trenton,NJ,Harborline Distributors TRENTON NJ,redist_full
+Harborline Distributors,Knoxville,TN,Harborline Distributors Inc. #58,short_sister
+Harborline Distributors,Baltimore,MD,Harborline Distributors - Baltimore,redist_full
+Prairie Fresh Supply,Knoxville,TN,Prairie Fresh Supply KNOXVILLE TN,erp_topup
+Prairie Fresh Supply,Albany,NY,Prairie Fresh Sply - Albany,short_sister
+Summit Restaurant Supply,Detroit,MI,Summit Restaurant Supply - Detroit,erp_topup
+Summit Restaurant Supply,Greensboro,NC,Summit Restaurant Supply (Greensboro),redist_full
+Lakeshore Foods,Altoona,PA,Lakeshore Fds #31,redist_full
+Lakeshore Foods,Savannah,GA,Lakeshore Foods #87,erp_only
+Lakeshore Foods,Hagerstown,MD,Lakeshore Foods #49,redist_full
+Lakeshore Foods,Springfield,MA,Lakeshore Foods Inc. SPRINGFIELD MA,redist_full
+Lakeshore Foods,Orlando,FL,Lakeshore Foods ORLANDO FL,redist_full
+Lakeshore Foods,Baltimore,MD,Lakeshore Foods - Baltimore,redist_full
+Redwood Culinary,Lancaster,PA,Redwood Culinary (Lancaster),redist_full
+Redwood Culinary,Evansville,IN,REDWOOD CULINARY #83,redist_full
+Canal Street Provisions,Huntsville,AL,Canal Street (Huntsville),redist_full
+Canal Street Provisions,Camden,NJ,Canal Street - Camden,redist_full
+Canal Street Provisions,Raleigh,NC,Canal Street Provisions RALEIGH NC,redist_full
+Canal Street Provisions,Richmond,VA,CANAL STREET PROVISIONS RICHMOND VA,redist_full
+Granite State Foodservice,Macon,GA,GRANITE ST FOOD SVC MACON,redist_full
+Granite State Foodservice,Frederick,MD,Granite State Foodservice Inc. FREDERICK MD,erp_topup
+Granite State Foodservice,Columbia,SC,Granite State Food Service (Columbia),erp_only
+Granite State Foodservice,Richmond,VA,Granite State RICHMOND VA,redist_full
+Granite State Foodservice,Pittsburgh,PA,Granite State Foodservice - Pittsburgh,redist_full
+Granite State Foodservice,Allentown,PA,Granite State Foodservice ALLENTOWN PA,erp_only
+Pinecrest Distribution,Hagerstown,MD,Pinecrest Dist. HAGERSTOWN MD,redist_full
+Pinecrest Distribution,Charlotte,NC,PINECREST DISTRIBUTION - Charlotte,redist_full
+Coastal Plains Food Group,Lansing,MI,Coastal Plains Food Group Inc. (Lansing),erp_topup
+Coastal Plains Food Group,Indianapolis,IN,Coastal Plains Food Group - Indianapolis,erp_topup
+Coastal Plains Food Group,Nashville,TN,Coastal Plains Food Group NASHVILLE TN,redist_full
+Coastal Plains Food Group,Asheville,NC,Coastal Plains Food Group ASHEVILLE NC,redist_full
+Coastal Plains Food Group,Worcester,MA,Coastal Plains - Worcester,erp_only
+Coastal Plains Food Group,Savannah,GA,COASTAL PLAINS FOOD GROUP - Savannah,redist_full
+Iron Valley Supply,Toledo,OH,Iron Valley TOLEDO OH,erp_topup
+Iron Valley Supply,Knoxville,TN,Iron Valley Supply - Knoxville,erp_topup
+Iron Valley Supply,Chattanooga,TN,Iron Valley Supply (Chattanooga),short_none
+Mesa Verde Foods,Nashville,TN,Mesa Verde Foods - Nashville,erp_topup
+Mesa Verde Foods,Akron,OH,Mesa Verde Foods (Akron),redist_full
+Twin Oaks Foodservice,Dayton,OH,Twin Oaks Foodservice (Dayton),redist_full
+Twin Oaks Foodservice,Morgantown,WV,Twin Oaks - Morgantown,redist_full
+Stonebridge Foods,Camden,NJ,Stonebridge Foods (Camden),erp_topup
+Stonebridge Foods,Toledo,OH,Stonebridge Foods - Toledo,redist_full
+Stonebridge Foods,Savannah,GA,Stonebridge Foods Inc. SAVANNAH GA,redist_full
+Stonebridge Foods,Akron,OH,STONEBRIDGE FOODS - Akron,erp_only
+Stonebridge Foods,Cleveland,OH,Stonebridge Foods (Cleveland),redist_full
+Evergreen Food Partners,Grand Rapids,MI,Evergreen Food Partners (Grand Rapids),unmatched
+Evergreen Food Partners,Trenton,NJ,Evergreen Food Partners #50,redist_full
+Evergreen Food Partners,Worcester,MA,Evergreen Food Partners Inc. WORCESTER MA,erp_only
+Evergreen Food Partners,Evansville,IN,Evergreen Food Partners EVANSVILLE IN,redist_full
+Evergreen Food Partners,Erie,PA,Evergreen Food (Erie),redist_full
+Bluewater Provisions,Lexington,KY,Bluewater Provisions (Lexington),redist_full
+Bluewater Provisions,Detroit,MI,Bluewater Provisions DETROIT MI,redist_full
+Heartland Restaurant Supply,Hartford,CT,Heartland Restaurant Sply (Hartford),erp_topup
+Heartland Restaurant Supply,Cleveland,OH,Heartland Restaurant Sply (Cleveland),redist_full
+Heartland Restaurant Supply,Lexington,KY,Heartland Restaurant #37,redist_full
+Liberty Bell Foodservice,Hagerstown,MD,Liberty Bell (Hagerstown),redist_full
+Liberty Bell Foodservice,Chattanooga,TN,Liberty Bell CHATTANOOGA TN,redist_full
+Magnolia Food Co,Erie,PA,Magnolia Food ERIE PA,short_sister
+Magnolia Food Co,Reading,PA,MAGNOLIA FOOD CO - Reading,erp_only
+Magnolia Food Co,Macon,GA,MAGNOLIA FOOD CO #32,redist_full
+Magnolia Food Co,Huntsville,AL,Magnolia Food Co HUNTSVILLE AL,redist_full
+Magnolia Food Co,Frederick,MD,Magnolia Food Co (Frederick),redist_full
+Magnolia Food Co,Spartanburg,SC,Magnolia Food Co Inc. #80,erp_topup
+Old Dominion Provisions,Huntsville,AL,Old Dominion Provisions Inc. HUNTSVILLE AL,erp_topup
+Old Dominion Provisions,Greenville,SC,Old Dominion GREENVILLE SC,redist_full
+Old Dominion Provisions,Nashville,TN,Old Dominion Provisions NASHVILLE TN,short_sister
+Old Dominion Provisions,Macon,GA,Old Dominion MACON GA,redist_full
+Old Dominion Provisions,Memphis,TN,Old Dominion Provisions #79,erp_only
+Tri-County Foods,Asheville,NC,Tri-County Foods - Asheville,redist_full
+Tri-County Foods,Dover,DE,Tri-County Foods (Dover),redist_full
+Allegheny Food Supply,Dover,DE,Allegheny Food Supply Inc. #13,erp_topup
+Allegheny Food Supply,Worcester,MA,Allegheny Food #31,erp_only
+Allegheny Food Supply,Durham,NC,Allegheny Food Supply - Durham,erp_only
+Allegheny Food Supply,Orlando,FL,ALLEGHENY FOOD SUPPLY ORLANDO FL,erp_topup
+Allegheny Food Supply,Springfield,MA,Allegheny Food Supply #37,erp_topup
+Allegheny Food Supply,Knoxville,TN,Allegheny Food Supply (Knoxville),redist_full
+Seaboard Culinary,Scranton,PA,Seaboard Culinary - Scranton,redist_full
+Seaboard Culinary,Providence,RI,SEABOARD CULINARY - Providence,erp_topup
+Crossroads Foodservice,Fredericksburg,VA,CROSSROADS FOODSERVICE (Fredericksburg),redist_full
+Crossroads Foodservice,Huntsville,AL,CROSSROADS FOODSERVICE - Huntsville,erp_topup
+Crossroads Foodservice,Norfolk,VA,Crossroads Foodservice #96,redist_full
+Shenandoah Supply,Greensboro,NC,Shenandoah Sply (Greensboro),redist_full
+Shenandoah Supply,Frederick,MD,Shenandoah Supply #63,erp_only
+Shenandoah Supply,Macon,GA,Shenandoah Supply MACON GA,redist_full
+Shenandoah Supply,Roanoke,VA,Shenandoah Supply #44,redist_full
+Shenandoah Supply,Lexington,KY,Shenandoah Supply LEXINGTON KY,redist_full
+Shenandoah Supply,Lynchburg,VA,SHENANDOAH SUPPLY #69,short_none
+Shenandoah Supply,Reading,PA,Shenandoah Supply #33,redist_full
+Patriot Food Group,Nashville,TN,Patriot Food #62,redist_full
+Patriot Food Group,Albany,NY,Patriot Food #70,erp_only
+Patriot Food Group,Memphis,TN,Patriot Food Group MEMPHIS TN,redist_full
+Patriot Food Group,Springfield,MA,Patriot Food Group (Springfield),redist_full
+Patriot Food Group,Allentown,PA,Patriot Food Group (Allentown),redist_full
+Patriot Food Group,Raleigh,NC,Patriot Food Group (Raleigh),redist_full
+Patriot Food Group,Hagerstown,MD,Patriot Food Group HAGERSTOWN MD,redist_full
+Golden Harvest Distributors,Jacksonville,FL,GOLDEN HARVEST DISTRIBUTORS JACKSONVILLE FL,redist_full
+Golden Harvest Distributors,Memphis,TN,GOLDEN HARVEST DISTRIBUTORS - Memphis,erp_only
+Golden Harvest Distributors,Springfield,MA,Golden Harvest #26,redist_full
+Golden Harvest Distributors,Chattanooga,TN,Golden Harvest Dist. #46,erp_only
+Golden Harvest Distributors,Richmond,VA,GOLDEN HARVEST DISTRIBUTORS (Richmond),erp_only
+Golden Harvest Distributors,Raleigh,NC,Golden Harvest Distributors Inc. - Raleigh,redist_full
+Silver Creek Foods,Pittsburgh,PA,Silver Creek Foods - Pittsburgh,erp_topup
+Silver Creek Foods,Toledo,OH,Silver Creek Foods Inc. TOLEDO OH,short_sister
+Black Rock Provisions,Greenville,SC,BLACK ROCK PROVISIONS GREENVILLE SC,redist_full
+Black Rock Provisions,Columbia,SC,BLACK ROCK PROVISIONS COLUMBIA SC,erp_topup
+Black Rock Provisions,Lexington,KY,Black Rock Provisions #62,redist_full
+Black Rock Provisions,Charleston,WV,Black Rock Provisions (Charleston),redist_full
+Black Rock Provisions,Bowling Green,KY,Black Rock Provisions BOWLING GREEN KY,short_sister
+Black Rock Provisions,Altoona,PA,Black Rock #35,redist_full
+Sycamore Foodservice,Durham,NC,Sycamore Food Service (Durham),redist_full
+Sycamore Foodservice,Toledo,OH,Sycamore Foodservice #48,redist_full
+Sycamore Foodservice,Knoxville,TN,Sycamore Foodservice Inc. - Knoxville,erp_topup
+Sycamore Foodservice,Dayton,OH,Sycamore Foodservice (Dayton),erp_topup
+Sycamore Foodservice,Frederick,MD,Sycamore Foodservice - Frederick,erp_topup
+Sycamore Foodservice,Altoona,PA,SYCAMORE FOODSERVICE #70,redist_full
+Hudson Valley Food Co,Morgantown,WV,Hudson Valley Food Company - Morgantown,short_none
+Hudson Valley Food Co,Orlando,FL,Hudson Valley (Orlando),erp_topup
+Hudson Valley Food Co,Salisbury,MD,Hudson Valley Food Co - Salisbury,redist_full
+Hudson Valley Food Co,Huntsville,AL,Hudson Valley Food Co - Huntsville,short_none
+Hudson Valley Food Co,Syracuse,NY,Hudson Valley Food Co (Syracuse),erp_topup
+Chesapeake Food Partners,Columbia,SC,Chesapeake Food Partners COLUMBIA SC,redist_full
+Chesapeake Food Partners,Pittsburgh,PA,Chesapeake Food Partners PITTSBURGH PA,redist_full
+Piedmont Restaurant Supply,Allentown,PA,Piedmont Restaurant Supply - Allentown,redist_full
+Piedmont Restaurant Supply,Camden,NJ,Piedmont Restaurant Sply #44,redist_full
+Piedmont Restaurant Supply,Salisbury,MD,Piedmont Restaurant Supply Inc. SALISBURY MD,erp_topup
+Buckeye Provisions,Grand Rapids,MI,Buckeye Provisions (Grand Rapids),short_none
+Buckeye Provisions,Columbus,OH,Buckeye Provisions #48,erp_topup
+Bluegrass Foodservice,Worcester,MA,BLUEGRASS FOODSERVICE WORCESTER MA,redist_full
+Bluegrass Foodservice,Jacksonville,FL,Bluegrass Foodservice Inc. (Jacksonville),redist_full
+Bluegrass Foodservice,Syracuse,NY,Bluegrass Foodservice Inc. SYRACUSE NY,erp_topup
+Bluegrass Foodservice,Evansville,IN,Bluegrass Foodservice (Evansville),redist_full
+Bluegrass Foodservice,Hartford,CT,Bluegrass Foodservice #77,erp_only
+Bluegrass Foodservice,Spartanburg,SC,Bluegrass Foodservice Inc. SPARTANBURG SC,redist_full
+Gulfstream Supply,Nashville,TN,Gulfstream Supply #96,redist_full
+Gulfstream Supply,Albany,NY,Gulfstream Sply - Albany,redist_full
+Gulfstream Supply,Newark,NJ,GULFSTREAM SUPPLY #21,redist_full
+Cumberland Foods,Richmond,VA,Cumberland Foods - Richmond,redist_full
+Cumberland Foods,Columbia,SC,Cumberland Foods Inc. COLUMBIA SC,redist_full
+Cumberland Foods,Cincinnati,OH,Cumberland Foods CINCINNATI OH,redist_full
+Cumberland Foods,Lexington,KY,Cumberland Foods LEXINGTON KY,erp_only
+Fairview Distribution,Dayton,OH,Fairview Distribution #11,erp_only
+Fairview Distribution,Atlanta,GA,FAIRVIEW DISTRIBUTION #19,short_none
+Fairview Distribution,Birmingham,AL,Fairview Distribution (Birmingham),erp_topup
+Fairview Distribution,Augusta,GA,FAIRVIEW DISTRIBUTION #59,redist_full
+Fairview Distribution,Spartanburg,SC,Fairview Dist. (Spartanburg),redist_full
+Riverbend Wholesale,Newark,NJ,Riverbend Wholesale (Newark),redist_full
+Riverbend Wholesale,Memphis,TN,Riverbend Wholesale MEMPHIS TN,erp_only
+Riverbend Wholesale,Allentown,PA,Riverbend Wholesale - Allentown,erp_only
+Riverbend Wholesale,Pittsburgh,PA,Riverbend Wholesale (Pittsburgh),redist_full
+Copperline Distributing,Greensboro,NC,Copperline Distributing GREENSBORO NC,redist_full
+Copperline Distributing,Fredericksburg,VA,Copperline Distributing - Fredericksburg,redist_full
+Copperline Distributing,Providence,RI,COPPERLINE DISTRIBUTING #96,redist_full
+Copperline Distributing,Rochester,NY,Copperline Distributing Inc. (Rochester),redist_full
+Bayfront Supply Co,Spartanburg,SC,Bayfront Supply Co SPARTANBURG SC,redist_full
+Bayfront Supply Co,Binghamton,NY,Bayfront Supply Company BINGHAMTON NY,redist_full
+Bayfront Supply Co,Nashville,TN,Bayfront Supply #48,redist_full
+Bayfront Supply Co,Hartford,CT,Bayfront Supply Co #48,redist_full
+Riverbend Wholesale,Harrisburg,PA,Riverbend Wholesale - Harrisburg,unmatched
